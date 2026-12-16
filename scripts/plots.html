@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подбор объявлений · Результаты экспериментов</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f7;color:#172f43;font:16px/1.6 system-ui,sans-serif}
+main,header{max-width:1090px;margin:auto;padding:0 22px}
+header{padding-top:38px}
+a{color:#096960;text-underline-offset:4px}
+h1,h2{line-height:1.2;letter-spacing:-.03em;margin:16px 0}
+h1{font-size:clamp(28px,5vw,43px)}
+h2{font-size:26px}
+p{max-width:800px;color:#41576b}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0}
+nav a{padding:6px 12px;border-radius:7px;border:1px solid #bdd6d4;text-decoration:none;background:white}
+nav a:hover,nav a:focus{background:#d8f0eb}
+section{padding:25px 0;border-top:1px solid #cddbe1}
+section span{font-size:15px;color:#087d76;margin-right:12px;vertical-align:middle}
+article{background:white;border-radius:14px;border:1px solid #dde5e9;overflow:auto;margin:16px 0}
+.chart{min-width:780px}
+footer{padding:16px 0 52px}
+</style>
+<header id="top">
+<a href="https://github.com/shikhmi/i2i-recommender">Код и методика на GitHub</a>
+<h1>Как меняется качество рекомендаций</h1>
+<p>От первых просмотров до выбора модели. На графиках можно посмотреть значения при наведении, скрыть ряд нажатием на легенду и переключить метрику там, где есть кнопки.</p>
+<nav aria-label="Разделы"></nav>
+</header>
+<main><noscript>Для графиков требуется JavaScript.</noscript><footer><a href="#top">К началу ↑</a></footer></main>
+<script>/* PLOTLY */</script>
+<script>
+const sections = /* DATA */;
+const main = document.querySelector('main');
+const plots = [];
+for (const {id, name, file, note, charts} of sections) {
+  const link = document.createElement('a');
+  link.href = '#s' + id;
+  link.textContent = name;
+  document.querySelector('nav').append(link);
+  const section = document.createElement('section');
+  section.id = 's' + id;
+  section.innerHTML = `<h2><span>${id}</span>${name}</h2><p>${note}</p>`;
+  main.insertBefore(section, main.querySelector('footer'));
+  for (const {data, layout} of charts) {
+    const card = document.createElement('article');
+    const chart = document.createElement('div');
+    chart.className = 'chart';
+    card.append(chart);
+    section.append(card);
+    plots.push(Plotly.newPlot(chart, data, layout, {responsive:true, displayModeBar:false}));
+  }
+  const notebook = document.createElement('a');
+  notebook.href = 'https://github.com/shikhmi/i2i-recommender/blob/main/notebooks/' + file;
+  notebook.textContent = 'Открыть ноутбук ↗';
+  section.append(notebook);
+}
+Promise.all(plots).then(() => {
+  document.body.dataset.ready = 'true';
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+</script>
+</html>
