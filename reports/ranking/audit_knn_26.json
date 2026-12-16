@@ -1,0 +1,112 @@
+{
+  "day": 26,
+  "model_sha256": "6013d7d4b4b0122e5bd0d92d401e88e257e765f5b142d163b175f2f1bca0a7f3",
+  "requests": 517374,
+  "nonempty": 8356,
+  "targets": 14150,
+  "candidate_rows_checked": 835469,
+  "queries_by_ndcg_change": {
+    "improved": 1101,
+    "unchanged": 6697,
+    "worsened": 558,
+    "no_hit": 4389
+  },
+  "recall100": 0.39908614707511364,
+  "recipe": "personal_knn",
+  "personal_knn_ndcg10": 0.15238716042461647,
+  "catboost_ndcg10": 0.16906578967016697,
+  "catboost_delta": 0.016678629245550497,
+  "ceiling": 0.4166554750507574,
+  "best_catboost_trees": 220,
+  "selected": "catboost",
+  "variants": [
+    {
+      "method": "personal_knn",
+      "trees": 0,
+      "ndcg10": 0.1523871604246164
+    },
+    {
+      "method": "catboost",
+      "trees": 40,
+      "ndcg10": 0.1641486489014709
+    },
+    {
+      "method": "catboost",
+      "trees": 80,
+      "ndcg10": 0.1674093691537604
+    },
+    {
+      "method": "catboost",
+      "trees": 140,
+      "ndcg10": 0.1684883908361629
+    },
+    {
+      "method": "catboost",
+      "trees": 220,
+      "ndcg10": 0.1690657896701669
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "catboost": "1.2.8",
+    "duckdb": "1.4.3",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  },
+  "feature_set": "knn",
+  "paired": {
+    "users": 6867,
+    "repeats": 2000,
+    "seed": 42,
+    "changes": {
+      "features_140": {
+        "before": 0.16444798084528803,
+        "after": 0.1684883908361629,
+        "delta": 0.004040409990874885,
+        "ci95": [
+          0.0025547113760218004,
+          0.005603964917345724
+        ],
+        "improved": 710,
+        "worsened": 518,
+        "unchanged": 7128
+      },
+      "features_220": {
+        "before": 0.16522553737150117,
+        "after": 0.16906578967016697,
+        "delta": 0.0038402522986657984,
+        "ci95": [
+          0.002156400768104815,
+          0.005403270183304404
+        ],
+        "improved": 727,
+        "worsened": 542,
+        "unchanged": 7087
+      },
+      "retrain_140": {
+        "before": 0.16185682834378112,
+        "after": 0.16444798084528803,
+        "delta": 0.002591152501506886,
+        "ci95": [
+          0.0010794237024570428,
+          0.004214639180666927
+        ],
+        "improved": 605,
+        "worsened": 555,
+        "unchanged": 7196
+      },
+      "best_catboost_vs_original": {
+        "before": 0.16185682834378112,
+        "after": 0.16906578967016697,
+        "delta": 0.007208961326385841,
+        "ci95": [
+          0.00525922648504009,
+          0.00928774905568251
+        ],
+        "improved": 767,
+        "worsened": 564,
+        "unchanged": 7025
+      }
+    }
+  }
+}

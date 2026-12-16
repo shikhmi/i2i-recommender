@@ -1,0 +1,5 @@
+metric,entities,minimum,p25,median,p90,p99,maximum
+events_per_catalog_item,18702097,0,0,0,8,60,25371
+events_per_observed_item,10349822,1,1,3,22,97,25371
+events_per_user,2235923,1,3,9,105,595,22899
+unique_items_per_user,2235923,1,2,7,72,387,9606

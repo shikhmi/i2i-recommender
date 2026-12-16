@@ -1,0 +1,3 @@
+sample,requests,distinct_requests,users,anchors,distinct_groups,no_valid_anchor,among_latest,exact_match,tied_requests,only_anchor_in_6h,earliest_us,latest_us,min_pool,median_pool,p90_pool,max_pool,small_before_contacts,small_after_contacts,empty_after_contacts
+extra,539098,539098,198659,350574,539098,0,539098,532657,12242,406268,-21600000000,-1000000,0,15771,134767,686970,13,13,1
+main,31038,31038,11397,28661,31038,0,31038,30685,695,23310,-21600000000,-1000000,3,15661,134767,686970,1,1,0

@@ -1,0 +1,69 @@
+{
+  "day": 28,
+  "recipe": "personal_knn",
+  "train_days": [
+    15,
+    18,
+    21,
+    24
+  ],
+  "validation_day": 26,
+  "method": "catboost",
+  "candidate_rows_checked": 970911,
+  "buyers": 7715,
+  "rows": [
+    {
+      "method": "personal_knn",
+      "trees": 0,
+      "day": 28,
+      "requests": 527337,
+      "nonempty": 9710,
+      "pairs": 17201,
+      "recall100": 0.3789285086662628,
+      "recall100_all": 0.006977313974079975,
+      "misses": 5329,
+      "oracle_ndcg10": 0.3955420365717742,
+      "ndcg10": 0.1461384516322674,
+      "ndcg10_all": 0.0026908871657959073,
+      "delta": 0.0
+    },
+    {
+      "method": "catboost",
+      "trees": 220,
+      "day": 28,
+      "requests": 527337,
+      "nonempty": 9710,
+      "pairs": 17201,
+      "recall100": 0.3789285086662628,
+      "recall100_all": 0.006977313974079975,
+      "misses": 5329,
+      "oracle_ndcg10": 0.3955420365717742,
+      "ndcg10": 0.16238067523080363,
+      "ndcg10_all": 0.0029899596586075,
+      "delta": 0.01624222359853622
+    }
+  ],
+  "selection_sha256": "5631e8914c109924fd757a2ea517fb23a0b54cb32d7cd366d61a45485a8cd048",
+  "model_sha256": "6013d7d4b4b0122e5bd0d92d401e88e257e765f5b142d163b175f2f1bca0a7f3",
+  "feature_count": 28,
+  "queries_by_ndcg_change": {
+    "improved": 1231,
+    "unchanged": 7839,
+    "worsened": 640,
+    "no_hit": 5329
+  },
+  "paired": {
+    "repeats": 2000,
+    "seed": 42,
+    "before": 0.1461384516322674,
+    "after": 0.16238067523080363,
+    "delta": 0.01624222359853623,
+    "ci95": [
+      0.01399469355672287,
+      0.01856575133308104
+    ],
+    "improved": 1231,
+    "worsened": 640,
+    "unchanged": 7839
+  }
+}

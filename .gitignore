@@ -1,0 +1,28 @@
+# Окружение и локальные файлы
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+notebooks/*_backup.ipynb
+.DS_Store
+.env
+.env.*
+*.zip
+*.pyz
+
+# Данные и обученные модели
+data/
+*.parquet
+*.duckdb*
+*.cbm
+*.npz
+catboost_info/
+examples_*.csv
+
+# В Git остаются агрегаты и обязательный расширенный прогноз
+answer*.csv
+!/answer_extra.csv
+reports/replay/
+reports/candidates/run.json
+reports/**/*.html

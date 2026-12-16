@@ -1,0 +1,55 @@
+{
+  "recipe": "personal_knn",
+  "weights": [
+    4,
+    [
+      0.25,
+      0.5,
+      5,
+      1,
+      0.6,
+      2.4
+    ]
+  ],
+  "training_recipe": "personal",
+  "model_sha256": "8583917f1abb4b4af2f4e27770f6956680b47984ce7992db944328c5a094c9a0",
+  "candidate_rows_checked": 835469,
+  "rows": [
+    {
+      "method": "personal_knn",
+      "trees": 0,
+      "day": 26,
+      "requests": 517374,
+      "nonempty": 8356,
+      "pairs": 14150,
+      "recall100": 0.39908614707511364,
+      "recall100_all": 0.006445557459322753,
+      "misses": 4389,
+      "oracle_ndcg10": 0.4166554750507574,
+      "ndcg10": 0.15238716042461647,
+      "ndcg10_all": 0.0024611733726629,
+      "delta": 0.0
+    },
+    {
+      "method": "catboost",
+      "trees": 140,
+      "day": 26,
+      "requests": 517374,
+      "nonempty": 8356,
+      "pairs": 14150,
+      "recall100": 0.39908614707511364,
+      "recall100_all": 0.006445557459322753,
+      "misses": 4389,
+      "oracle_ndcg10": 0.4166554750507574,
+      "ndcg10": 0.16185682834378112,
+      "ndcg10_all": 0.0026141160120930606,
+      "delta": 0.009469667919164648
+    }
+  ],
+  "queries_by_ndcg_change": {
+    "improved": 936,
+    "unchanged": 6826,
+    "worsened": 594,
+    "no_hit": 4389
+  }
+}

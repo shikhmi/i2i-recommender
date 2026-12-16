@@ -1,0 +1,33 @@
+{
+  "csv_sha256": {
+    "activity.csv": "f34c8d80569eb9ab8f322a8cb69ef091dd90cb18d48f15e94f34651cd4df46ab",
+    "anchors.csv": "d913859b0ac48c8c1e0342bf8caa7854c45b59005f44cdbd14eaa8946cfbc496",
+    "catalog.csv": "48535ecc439c5489b6ca6b465574eb47e0c14e4fa37b84be230fe3aa87eefea7",
+    "categories.csv": "fe199ac44954ed951dfa0e11e9dd6643dbb88d27260e8905df2eeb7a3af0b1cb",
+    "conversion.csv": "a7fe6bdf9d0049f29cb58a3b7b6d8be75f085ad5c38798a9b327395b31252d9f",
+    "daily.csv": "ebe53248401d695ab37970609372d0b0f71b8b353737960a0b1b8b76a77e58b0",
+    "delays.csv": "5e92af6f870bcc80b83a26a783cb6ad96a8c2b3379969928ef611933c496f765",
+    "distributions.csv": "ac730993a44c693ee71b47799a5258eb616841f506ea8d2c2a05c79af565eb31",
+    "folds.csv": "71c6ef3e8c686eb3e22b51b57ef5f5bdfb6d7238a40c13edb1edb78e0da0c7d5",
+    "gaps.csv": "e1c5cf7a3c4bb76596d33c32eb8be9da7594330c9e12c62b33c4eef7cf5e138b",
+    "history.csv": "4b506b483509654d63b12ed184563b076149fa31682145aef3fbd313d7912ad8",
+    "recency.csv": "69eb36579544cb7286a9e4897a11a82667386effa6c6c5be3ad5e84c01dcb409",
+    "requests.csv": "e1c880c8e72464418139ec1561b3a24eeaba4daa1cf92efd6b9a42601e145b4a",
+    "sensitivity.csv": "b1805564fbbbfcb9a17d4b8b370b75eab1a53ee809c625bbfdae02589fd87909"
+  },
+  "duckdb": "1.4.3",
+  "source_sha256": {
+    "catalog.parquet": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec",
+    "history.parquet": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249",
+    "requests.parquet": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36",
+    "requests_extra.parquet": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+  },
+  "target_days": [
+    15,
+    18,
+    21,
+    24,
+    26
+  ],
+  "tie_break": "max(item_id)"
+}

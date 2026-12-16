@@ -1,0 +1,49 @@
+{
+  "day": 26,
+  "requests": 517374,
+  "nonempty": 8356,
+  "targets": 14150,
+  "candidate_rows_checked": 835469,
+  "queries_by_ndcg_change": {
+    "improved": 781,
+    "unchanged": 7116,
+    "worsened": 459,
+    "no_hit": 4896
+  },
+  "recall100": 0.3420343786382242,
+  "personal_ndcg10": 0.14901898243240153,
+  "catboost_ndcg10": 0.1579163513576947,
+  "catboost_delta": 0.008897368925293164,
+  "ceiling": 0.3583728840549186,
+  "best_catboost_trees": 140,
+  "selected": "catboost",
+  "variants": [
+    {
+      "method": "personal",
+      "trees": 0,
+      "ndcg10": 0.1490189824324015
+    },
+    {
+      "method": "catboost",
+      "trees": 40,
+      "ndcg10": 0.1549305698098513
+    },
+    {
+      "method": "catboost",
+      "trees": 80,
+      "ndcg10": 0.1563420359393959
+    },
+    {
+      "method": "catboost",
+      "trees": 140,
+      "ndcg10": 0.1579163513576947
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "catboost": "1.2.8",
+    "duckdb": "1.4.3",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  }
+}

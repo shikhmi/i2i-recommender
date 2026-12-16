@@ -1,0 +1,73 @@
+{
+  "day": 26,
+  "requests": 517374,
+  "nonempty": 8356,
+  "buyers": 6867,
+  "targets": 14150,
+  "candidates": 835469,
+  "embedded": 819253,
+  "recall100": 0.39908614707511364,
+  "rrf_ndcg10": 0.15238716042461647,
+  "history": {
+    "no_history": {
+      "requests": 491,
+      "low": -0.015319280989357382,
+      "high": 0.0028451674128453183,
+      "before": 0.13755425479371547,
+      "after": 0.1312285810940857,
+      "delta": -0.00632567369962977,
+      "improved": 37,
+      "worsened": 50,
+      "unchanged": 404
+    },
+    "with_history": {
+      "requests": 7865,
+      "low": -0.001625034239332988,
+      "high": 0.0017774791178605386,
+      "before": 0.17103300691420226,
+      "after": 0.17113639079685472,
+      "delta": 0.00010338388265246408,
+      "improved": 628,
+      "worsened": 607,
+      "unchanged": 6630
+    }
+  },
+  "ceiling": 0.4166554750507574,
+  "misses": 4389,
+  "baseline": "6013d7d4b4b0122e5bd0d92d401e88e257e765f5b142d163b175f2f1bca0a7f3",
+  "model": "2259b6c0584c52a994075074c46d678f9aac45d828295bdf30942e56c3ee0c14",
+  "train_days": [
+    15,
+    18,
+    21,
+    24
+  ],
+  "als": {
+    "factors": 32,
+    "iterations": 10,
+    "regularization": 0.1,
+    "alpha": 1.0,
+    "random_state": 42,
+    "num_threads": 1,
+    "use_cg": true
+  },
+  "catboost": {
+    "loss_function": "PairLogit",
+    "iterations": 220,
+    "depth": 6,
+    "learning_rate": 0.08,
+    "l2_leaf_reg": 4,
+    "random_seed": 42,
+    "thread_count": 1,
+    "task_type": "CPU",
+    "allow_writing_files": false,
+    "verbose": false
+  },
+  "fixed_trees": 220,
+  "best_als_trees": 220,
+  "seed": 42,
+  "repeats": 2000,
+  "fit_seconds": 116.10465783439577,
+  "collection_peak_mib": 7907.2,
+  "peak_mib": 400.7
+}

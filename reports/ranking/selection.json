@@ -1,0 +1,92 @@
+{
+  "recipe": "personal_knn",
+  "weights": [
+    4,
+    [
+      0.25,
+      0.5,
+      5,
+      1,
+      0.6,
+      2.4
+    ]
+  ],
+  "method": "catboost",
+  "trees": 220,
+  "delta": 0.016678629245550497,
+  "train_days": [
+    15,
+    18,
+    21,
+    24
+  ],
+  "validation_day": 26,
+  "params": {
+    "loss_function": "PairLogit",
+    "iterations": 220,
+    "depth": 6,
+    "learning_rate": 0.08,
+    "l2_leaf_reg": 4,
+    "random_seed": 42,
+    "thread_count": 1,
+    "task_type": "CPU",
+    "allow_writing_files": false,
+    "verbose": false
+  },
+  "feature_set": "knn",
+  "trial_sha256": {
+    "base": "cdf42b637c65605a686cde19399ae3514c9b656f46c35ed6b5b3223a9fff2f73",
+    "knn": "6013d7d4b4b0122e5bd0d92d401e88e257e765f5b142d163b175f2f1bca0a7f3"
+  },
+  "tested_trees": [
+    40,
+    80,
+    140,
+    220
+  ],
+  "best_catboost_trees": 220,
+  "features": [
+    "rank_region",
+    "rank_local",
+    "rank_history",
+    "rank_vv",
+    "rank_vm",
+    "sources",
+    "rrf_rank",
+    "n_history",
+    "anchor_age_min",
+    "same_location",
+    "item_age_min",
+    "viewers_7d",
+    "savers_7d",
+    "buyers_7d",
+    "viewers_1d",
+    "msg_rate",
+    "fav_rate",
+    "recent_share",
+    "my_views",
+    "my_favorites",
+    "touch_age_min",
+    "favorite_age_min",
+    "touch_gap_min",
+    "rank_knn",
+    "knn_score",
+    "knn_buyers",
+    "knn_writers",
+    "knn_max_affinity"
+  ],
+  "source_sha256": {
+    "history.parquet": "064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249",
+    "catalog.parquet": "e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec",
+    "requests.parquet": "9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36",
+    "requests_extra.parquet": "cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae"
+  },
+  "model_sha256": "6013d7d4b4b0122e5bd0d92d401e88e257e765f5b142d163b175f2f1bca0a7f3",
+  "versions": {
+    "python": "3.12.14",
+    "catboost": "1.2.8",
+    "duckdb": "1.4.3",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3"
+  }
+}
